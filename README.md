@@ -1,1 +1,187 @@
-# KIller
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/main.css" />
+    <title>AIRPODS</title>
+  </head>
+  <body>
+    <!------------------------- header start --------------------->
+    <header class="page__header">
+      <div class="container">
+        <div class="content">
+          <nav class="header__nav">
+            <a href="#!" class="nav__link">
+              <img src="./image/logo.svg" width="100" height="52" alt="logo" />
+            </a>
+
+            <a href="#!" class="nav__link">iMac</a>
+            <a href="#!" class="nav__link">iPad</a>
+            <a href="#!" class="nav__link">iPhone</a>
+          </nav>
+
+          <div class="user__action">
+            <img
+              src="./image/search.svg"
+              width="20"
+              height="20"
+              alt="search-icon"
+            />
+
+            <img
+              src="./image/shop.svg"
+              width="17"
+              height="19"
+              alt="shop-icon"
+            />
+          </div>
+
+          <button type="button" class="burger__menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+
+
+        </div>
+      </div>
+    </header>
+    <!------------------------- header end --------------------->
+
+    <main>
+      <!--------------- banner start ----------------------->
+
+      <section class="banner">
+        <h1 class="banner__title">AirPods Pro</h1>
+        <a href="#!" class="banner__link">
+          official site
+          <img src="./image/link.svg" width="16" height="15" alt="link-icon" />
+        </a>
+      </section>
+
+      <!----------------- banner end ------------------>
+
+      <section class="product">
+        <div class="container">
+          <div class="product__content">
+            <p class="content__text">
+              We refined the details of comfort, creating a new class of in-ear
+              headphones with a customizable fit that forms an exceptional seal
+              for Active Noise Cancellation. You’ll feel your music, not your
+              headphones.
+            </p>
+
+            <img
+              src="./image/airpods-01.png"
+              class="content__img"
+              alt="airpods-01"
+            />
+          </div>
+
+          <div class="product__content">
+            <img
+              src="./image/airpods-02.png"
+              class="content__img"
+              alt="airpods-02"
+            />
+
+            <p class="content__text">
+              The Wireless Charging Case delivers more than 24 hours of battery
+              life to keep you and your AirPods Pro on the go. And it’s
+              compatible with Qi-certified chargers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="info">
+        <div class="container">
+          <div class="info__content">
+            <p class="content__left-text">
+              Use the force sensor to easily control music and calls, and switch
+              between Active Noise Cancellation and Transparency mode.
+            </p>
+
+            <img
+              src="./image/airpods-03.png"
+              class="info__img"
+              alt="airpods-03"
+            />
+
+            <p class="content__right-text">
+              Designed to keep up with you, AirPods Pro are sweat and water
+              resistant,1 and they feature an expanded mesh microphone port that
+              improves call clarity in windy situations.
+            </p>
+          </div>
+        </div>
+      </section>
+
+
+        <section class="models">
+          <div class="container">
+            <div class="models__content">
+
+              <div class="content__card">
+                  <h2 class="card__title">iPhone 11 Pro</h2>
+                  <img src="./image/iPhone11Pro.png" class="card__img" alt="iPhone 11 Pro">
+                  <span class="card__price">Starting at $999</span>
+                <button type="button" class="card__btn">view</button>
+            </div>
+
+             <div class="content__card">
+                <h2 class="card__title">iPhone 11 Pro</h2>
+                <img src="./image/iPhone11Pro.png" class="card__img" alt="iPhone 11 Pro">
+                <span class="card__price">Starting at $999</span>
+                <button type="button" class="card__btn">view</button>
+            </div>
+
+             <div class="content__card">
+                <h2 class="card__title">iPhone 11 Pro</h2>
+                <img src="./image/iPhone11Pro.png" class="card__img" alt="iPhone 11 Pro">
+                <span class="card__price">Starting at $999</span>
+                <button type="button" class="card__btn">view</button>
+            </div>
+
+             <div class="content__card">
+                <h2 class="card__title">iPhone 11 Pro</h2>
+                <img src="./image/iPhone11Pro.png" class="card__img" alt="iPhone 11 Pro">
+                <span class="card__price">Starting at $999</span>
+                <button type="button" class="card__btn">view</button>
+            </div>
+        
+          </div>
+        </div>
+      </section>
+
+
+    </main>
+
+
+    <footer class="page__footer">
+      <div class="container">
+        <div class="content">
+          <a href="#!" class="footer__logo">
+            <img src="./image/logo.svg" width="100" height="53"  alt="logo">
+          </a>
+
+
+          <nav class="footer__nav">
+            <a href="#!" class="footer__nav-link">iMac</a>
+            <a href="#!" class="footer__nav-link">iPad</a>
+            <a href="#!" class="footer__nav-link">iPhone</a>
+          </nav>
+
+          <div class="footer__content">
+            <img src="./image/visa.svg" width="70" height="55" alt="">
+            <img src="./image/mastercard.svg" width="70" height="55" alt="">
+          </div>
+
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
